@@ -20,5 +20,5 @@ The Joy of Gunblobs
 
 ### Less funny, more informative:
 
-Tech Tree  
+[Tech Tree](Blob_Plus_Wiki/wiki/Tech-Tree)  
 Gunblob Tech Tree
